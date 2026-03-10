@@ -1,0 +1,79 @@
+<!-- pages/init/index.wxml -->
+<view class="page">
+
+  <!-- 状态栏占位 -->
+  <view style="height:{{statusBarHeight}}px;width:100%;"></view>
+
+  <!-- 标题 -->
+  <view class="header">
+    <text class="title">开始共建森林</text>
+    <text class="subtitle">记录每一个美好瞬间，见证爱情成长</text>
+  </view>
+
+  <!-- 英雄区：优先加载图片，无图时显示渐变占位 -->
+  <view class="hero-wrap">
+    <image
+      wx:if="{{heroImgLoaded !== false}}"
+      class="hero-img"
+      src="/assets/images/hero-couple.png"
+      mode="aspectFit"
+      bindload="onHeroLoad"
+      binderror="onHeroError"
+    />
+    <!-- 无图占位：紫色光晕球 -->
+    <view wx:if="{{!heroImgLoaded}}" class="hero-placeholder">
+      <view class="orb-outer">
+        <view class="orb-inner">
+          <view class="orb-shine"></view>
+        </view>
+      </view>
+      <view class="orb-base-glow"></view>
+    </view>
+  </view>
+
+  <!-- 操作卡片 -->
+  <view class="cards-row">
+
+    <!-- 日期卡 -->
+    <view class="card-cell">
+      <picker class="picker-block" mode="date" value="{{togetherDate}}" end="{{today}}" bindchange="onDateChange">
+        <view class="card">
+          <text class="card-emoji">📅</text>
+          <text class="card-label">在一起日期</text>
+          <view class="date-row">
+            <text class="date-val">{{togetherDateDisplay}}</text>
+            <text class="date-arrow"> ∨</text>
+          </view>
+        </view>
+      </picker>
+    </view>
+
+    <!-- 邀请卡 -->
+    <view class="card-cell" bindtap="onInviteFriend">
+      <view class="card {{partnerSelected ? 'card-active' : ''}}">
+        <view class="wechat-circle">
+          <text class="wechat-ico">💬</text>
+        </view>
+        <text class="card-label">邀请微信好友</text>
+        <text wx:if="{{partnerSelected}}" class="card-done">已邀请 ✓</text>
+      </view>
+    </view>
+
+  </view>
+
+  <!-- 按钮区 -->
+  <view class="btns">
+    <view class="btn-primary" bindtap="onStartBinding">
+      <text class="btn-primary-text">发起绑定</text>
+    </view>
+    <view class="btn-ghost" bindtap="onSkip">
+      <text class="btn-ghost-text">先体验单人森林</text>
+    </view>
+  </view>
+
+  <!-- tab 栏底部留白 -->
+  <view style="height:160rpx;"></view>
+
+</view>
+
+<custom-tab-bar id="tabBar" />

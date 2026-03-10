@@ -1,0 +1,29 @@
+<view class="tab-bar">
+  <view class="tab-bar-border"></view>
+
+  <view class="tab-bar-item" bindtap="switchTab" data-path="/pages/forest/index" data-index="0">
+    <text class="tab-emoji {{selected === 0 ? 'active-emoji' : ''}}">🌲</text>
+    <view class="tab-text {{selected === 0 ? 'active' : ''}}">森林</view>
+  </view>
+
+  <view class="tab-bar-item" bindtap="switchTab" data-path="/pages/timeline/timeline" data-index="1">
+    <text class="tab-emoji {{selected === 1 ? 'active-emoji' : ''}}">🕐</text>
+    <view class="tab-text {{selected === 1 ? 'active' : ''}}">时光</view>
+  </view>
+
+  <view class="tab-bar-item center-btn-wrap" bindtap="openPublish">
+    <view class="center-btn">
+      <text class="plus-icon">+</text>
+    </view>
+  </view>
+
+  <view class="tab-bar-item" bindtap="switchTab" data-path="/pages/library/index" data-index="2">
+    <text class="tab-emoji {{selected === 2 ? 'active-emoji' : ''}}">🌿</text>
+    <view class="tab-text {{selected === 2 ? 'active' : ''}}">树种库</view>
+  </view>
+
+  <view class="tab-bar-item" bindtap="switchTab" data-path="/pages/profile/index" data-index="3">
+    <text class="tab-emoji {{selected === 3 ? 'active-emoji' : ''}}">👤</text>
+    <view class="tab-text {{selected === 3 ? 'active' : ''}}">我的</view>
+  </view>
+</view>

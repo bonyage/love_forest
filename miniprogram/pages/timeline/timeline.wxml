@@ -1,0 +1,32 @@
+<view class="timeline-container">
+  <view class="header">
+    <text class="title">时间轴</text>
+    <image class="filter-icon" src="/assets/images/filter.png"></image>
+  </view>
+
+  <view class="timeline-list">
+    <view class="date-group">
+      <view class="date-header">
+        <view class="dot"></view>
+        <text class="date-text">2月28日 <text class="today">今天</text></text>
+      </view>
+
+      <view class="event-card">
+        <view class="card-top">
+          <text class="event-type">🌲 轻打卡</text>
+          <image class="tree-mini" src="/assets/images/trees/mini-1.png"></image>
+        </view>
+        <view class="card-content">今天补记一条轻打卡</view>
+        <view class="mood-icon">😀</view>
+      </view>
+
+      <view class="event-card">
+        <view class="card-top">
+          <text class="event-type">💖 约会活动</text>
+        </view>
+        <image class="event-photo" src="/assets/images/sample-photo.jpg" mode="aspectFill"></image>
+        <button class="btn-makeup">补记一条轻打卡</button>
+      </view>
+    </view>
+  </view>
+</view>

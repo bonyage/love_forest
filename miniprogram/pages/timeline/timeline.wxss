@@ -1,0 +1,95 @@
+.timeline-container {
+  min-height: 100vh;
+  background: #1A3328;
+  padding: 40rpx 30rpx 140rpx 30rpx; /* 底部留出tabbar空间 */
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 30rpx;
+  border-radius: 40rpx 40rpx 0 0;
+}
+
+.title {
+  font-size: 34rpx;
+  font-weight: bold;
+}
+
+/* 时间轴核心实现 */
+.timeline-list {
+  background: white;
+  padding: 0 30rpx 40rpx 30rpx;
+  border-radius: 0 0 40rpx 40rpx;
+  position: relative;
+}
+
+/* 贯穿的垂直线（注意：小程序不支持 ::before，需用真实 view 替代） */
+.timeline-list::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 44rpx; /* 定位到圆点中心 */
+  width: 4rpx;
+  background: #EBEAFA; /* 浅紫色线 */
+}
+
+.date-group {
+  position: relative;
+  padding-bottom: 30rpx;
+}
+
+.date-header {
+  display: flex;
+  align-items: center;
+  margin: 30rpx 0 20rpx 0;
+  position: relative;
+  z-index: 2; /* 确保圆点在线的上方 */
+}
+
+.dot {
+  width: 24rpx;
+  height: 24rpx;
+  background: #9D63D1;
+  border: 6rpx solid white;
+  border-radius: 50%;
+  margin-right: 20rpx;
+}
+
+.date-text {
+  font-size: 28rpx;
+  color: #9D63D1;
+  font-weight: bold;
+}
+.today {
+  color: #888888;
+  font-weight: normal;
+  margin-left: 10rpx;
+}
+
+/* 卡片样式 */
+.event-card {
+  margin-left: 54rpx; /* 避开左侧的线和圆点 */
+  background: #FFFFFF;
+  border: 2rpx solid #F0F0F0;
+  border-radius: 24rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0,0,0,0.02);
+}
+.event-photo {
+  width: 100%;
+  height: 200rpx;
+  border-radius: 16rpx;
+  margin-top: 16rpx;
+}
+.btn-makeup {
+  background: #7555D9;
+  color: white;
+  border-radius: 100rpx;
+  font-size: 26rpx;
+  margin-top: 20rpx;
+}

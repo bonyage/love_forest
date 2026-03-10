@@ -1,0 +1,230 @@
+/* pages/onboarding/init/index.wxss */
+
+.page {
+  min-height: 100vh;
+  background: #0C1E12;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* -- 标题 -- */
+.header {
+  padding: 20rpx 48rpx 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.title {
+  font-size: 56rpx;
+  font-weight: 800;
+  color: #FFFFFF;
+  text-align: center;
+  letter-spacing: 3rpx;
+}
+
+.subtitle {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.55);
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* -- 英雄区 -- */
+.hero-wrap {
+  width: 100%;
+  height: 440rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 440rpx;
+}
+
+/* 无图占位 */
+.hero-placeholder {
+  width: 100%;
+  height: 440rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.orb-outer {
+  width: 280rpx;
+  height: 280rpx;
+  border-radius: 140rpx;
+  background: radial-gradient(circle, rgba(100, 30, 210, 0.50) 0%, rgba(60, 8, 160, 0.20) 50%, transparent 75%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.orb-inner {
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: 100rpx;
+  background: radial-gradient(circle at 38% 30%, #A070FF 0%, #6530DC 30%, #3A0E9C 60%, #1C0858 85%, #0E0438 100%);
+  box-shadow: 0 0 50rpx 24rpx rgba(108, 44, 224, 0.70), 0 0 100rpx 50rpx rgba(78, 16, 196, 0.34);
+  position: relative;
+}
+
+.orb-shine {
+  position: absolute;
+  top: 14rpx;
+  left: 50%;
+  width: 80rpx;
+  height: 38rpx;
+  border-radius: 40rpx;
+  background: radial-gradient(ellipse, rgba(200, 155, 255, 0.44) 0%, transparent 70%);
+  transform: translateX(-50%);
+}
+
+.orb-base-glow {
+  position: absolute;
+  bottom: 60rpx;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 360rpx;
+  height: 50rpx;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(100, 38, 210, 0.38) 0%, transparent 70%);
+}
+
+/* -- 卡片行 -- */
+.cards-row {
+  display: flex;
+  flex-direction: row;
+  gap: 18rpx;
+  padding: 0 28rpx;
+  box-sizing: border-box;
+}
+
+.card-cell {
+  flex: 1;
+  min-width: 0;
+}
+
+.picker-block {
+  display: block;
+  width: 100%;
+}
+
+.card {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(18, 38, 24, 0.92);
+  border: 1.5rpx solid rgba(255, 255, 255, 0.10);
+  border-radius: 22rpx;
+  padding: 28rpx 18rpx 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10rpx;
+  min-height: 196rpx;
+}
+
+.card-active {
+  border-color: rgba(148, 68, 255, 0.50);
+  background: rgba(72, 18, 180, 0.18);
+}
+
+.card-emoji {
+  font-size: 44rpx;
+  line-height: 1;
+}
+
+.card-label {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.62);
+  text-align: center;
+}
+
+.date-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+.date-val {
+  font-size: 22rpx;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.date-arrow {
+  font-size: 18rpx;
+  color: rgba(255, 255, 255, 0.40);
+}
+
+.wechat-circle {
+  width: 72rpx;
+  height: 72rpx;
+  border-radius: 36rpx;
+  background: #07C160;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4rpx 16rpx rgba(7, 193, 96, 0.40);
+}
+
+.wechat-ico {
+  font-size: 36rpx;
+  line-height: 1;
+}
+
+.card-done {
+  font-size: 22rpx;
+  color: #A78BFF;
+  font-weight: 600;
+}
+
+/* -- 按钮 -- */
+.btns {
+  padding: 24rpx 28rpx 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+.btn-primary {
+  width: 100%;
+  height: 106rpx;
+  border-radius: 53rpx;
+  background: linear-gradient(135deg, #7B2FEC, #A85AF0, #C080F6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 36rpx rgba(120, 46, 232, 0.55);
+}
+
+.btn-primary-text {
+  color: #FFFFFF;
+  font-size: 34rpx;
+  font-weight: 700;
+  letter-spacing: 4rpx;
+}
+
+.btn-ghost {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56rpx;
+}
+
+.btn-ghost-text {
+  font-size: 28rpx;
+  color: rgba(255, 255, 255, 0.46);
+  letter-spacing: 1rpx;
+}

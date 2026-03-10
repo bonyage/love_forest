@@ -1,0 +1,67 @@
+.tab-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 120rpx;
+  background: white;
+  display: flex;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-shadow: 0 -4rpx 16rpx rgba(0, 0, 0, 0.05);
+}
+
+.tab-bar-item {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.tab-icon {
+  width: 48rpx;
+  height: 48rpx;
+  margin-bottom: 6rpx;
+}
+
+.tab-emoji {
+  font-size: 40rpx;
+  opacity: 0.4;
+  margin-bottom: 4rpx;
+}
+
+.active-emoji {
+  opacity: 1;
+}
+
+.tab-text {
+  font-size: 20rpx;
+  color: #888888;
+}
+
+.tab-text.active {
+  color: #9D63D1;
+  font-weight: bold;
+}
+
+/* 凸起按钮样式 */
+.center-btn-wrap {
+  position: relative;
+  top: -30rpx;
+}
+.center-btn {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #B275F1 0%, #8352DE 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 8rpx 20rpx rgba(157, 99, 209, 0.4);
+}
+.plus-icon {
+  color: white;
+  font-size: 60rpx;
+  font-weight: 300;
+  line-height: 1;
+}
